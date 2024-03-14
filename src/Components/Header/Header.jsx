@@ -15,7 +15,7 @@ const Header = ({ header, social }) => {
     <header className={styles['header-wrapper']}>
       <div className={styles.header}>
         <div className={styles.image}>
-          <Image src={imageUrl(image).url()} layout='fill' />
+          <Image src={imageUrl(image).url()} layout='fill' objectFit='contain' />
         </div>
         <div className={styles.content}>
           <span>Olá 👋 meu nome é {name}. Sou um...</span>
