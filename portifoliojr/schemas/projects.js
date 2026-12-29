@@ -47,8 +47,10 @@ export default {
                 title: 'Description',
                 type: 'text',
               },
-              {
-                name: 'url',
+                {name: 'descriptionEn', title: 'Description (English)', type: 'text'},
+                {name: 'descriptionEs', title: 'Descripción (español)', type: 'text'},
+                {
+                  name: 'url',
                 title: 'URL',
                 type: 'string',
               },

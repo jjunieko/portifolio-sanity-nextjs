@@ -1,0 +1,68 @@
+{
+  "language": "Language",
+  "menu": "Menu",
+  "sections": {
+    "inicio": "Home",
+    "experiencia": "Experience",
+    "especialidades": "Expertise",
+    "projetos": "Projects"
+  },
+  "contact": "Let’s talk",
+  "heading": "Software engineering & AI",
+  "title": "Technical leadership, software engineering and AI",
+  "intro": "I’m a senior software engineer with over 8 years of experience. I lead technical decisions for distributed systems and build AI agents at Catálise.",
+  "download": "Download CV",
+  "work": "Areas of work",
+  "workstreams": [
+    [
+      "AI agents",
+      "Python",
+      "LLMs",
+      "n8n & Blip"
+    ],
+    [
+      "Funds",
+      "APIs",
+      "Java & PHP",
+      "FID/FIDC"
+    ],
+    [
+      "Operations",
+      "AWS",
+      "Logs",
+      "Observability"
+    ]
+  ],
+  "funds": "I build integrations for securities management and FID/FIDC fund operations using Java 17, Spring Boot, Laravel, Hyperf and Python.",
+  "ops": "I optimize queries and use structured logs to monitor financial transactions in production. I also work with AWS and continuous integration and delivery pipelines.",
+  "education": "Education and career goals",
+  "study": "My goal is to work as a Tech Lead or Staff Engineer in software and AI. After completing an MBA in Software Engineering at Unyleya, I started two MBA programs at Educaminas, in Software Architecture and Artificial Intelligence. I expect to complete both in June 2027.",
+  "less": "Show less",
+  "more": "View all projects",
+  "areas": [
+    [
+      "Software architecture",
+      "Microservices, critical APIs and event processing with Kafka and RabbitMQ.",
+      "At 200DEV, I helped make architectural decisions to reduce coupling between financial services. I’m now studying software architecture in my MBA program at Educaminas."
+    ],
+    [
+      "Artificial intelligence",
+      "Applications with LLMs, RAG, fine-tuning and AI agent harnesses.",
+      "At Catálise, I connect agents to APIs and business rules. I study how to compare responses with and without context retrieval and how to use harnesses to control tools and evaluate agents."
+    ],
+    [
+      "Cyber defense",
+      "Application security, access control and protection for AI systems.",
+      "I focus on limiting permissions, protecting sensitive data and logging actions for incident investigations. For agents, this includes checking access to each tool."
+    ]
+  ],
+  "projects": {
+    "FitBank 450": "I built Pix payments, account statements and proof-of-life verification for banking apps.",
+    "BRBCARD": "I developed and updated card apps and published new releases to app stores.",
+    "Ebserh · Gov.br": "I adapted Ebserh app interfaces to the Brazilian federal government’s design system.",
+    "Assefaz": "I migrated the portal to Next.js with content management in Sanity.",
+    "Nação BRB FLA": "I helped build and improve the Flutter app.",
+    "ASO Medicina": "I developed the clinic’s website with content managed in Sanity.",
+    "Working Tech": "I built websites and data dashboards and updated mobile apps."
+  }
+}

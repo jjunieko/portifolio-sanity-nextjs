@@ -1,0 +1,48 @@
+[
+  {
+    "company": "Catálise",
+    "role": "Senior Software Engineer",
+    "period": "Jun 2025 – Present",
+    "description": "I build agents and chatbots that connect language models to APIs and business rules. I develop proofs of concept with Python, Ollama, Groq, n8n and Blip.",
+    "detail": "I develop services for securities management and FID/FIDC fund operations using Java 17, Spring Boot and PHP. I optimize queries and use structured logs to trace production transactions on AWS."
+  },
+  {
+    "company": "200DEV",
+    "role": "Senior Software Engineer",
+    "period": "Mar 2024 – Jul 2025",
+    "description": "I cut response times for critical APIs by about 30%. I contributed to architectural decisions that reduced coupling across Open Finance, Pix, DDA and bank payment slip services.",
+    "detail": "I implemented asynchronous processing with Kafka and RabbitMQ, connected LLMs to internal tools via MCP and built automated customer service workflows in Java."
+  },
+  {
+    "company": "GLOBAL HITSS",
+    "role": "Developer Analyst III · Senior Software Engineer",
+    "period": "Sep 2022 – Apr 2024",
+    "description": "I led technical decisions to modernize Ebserh hospital systems, including AGHU. I integrated legacy systems using REST APIs and messaging to reduce communication failures.",
+    "detail": "I coordinated delivery with product and business teams, from web and mobile development through app store releases and production operations on Azure with Docker."
+  },
+  {
+    "company": "FINITUM LIMITED",
+    "role": "Senior Software Engineer · Independent Consultant",
+    "period": "Jan 2021 – Dec 2023",
+    "description": "At Smiles, I integrated AI, React interfaces and AWS Lambda services. At Toro Investimentos, I built mobile features using real-time market data.",
+    "detail": "At In.Pacto, I restructured platforms for Assefaz and Embratur with tiered access on AWS. For Catálise Investimentos, I automated financial data processing using LLMs."
+  },
+  {
+    "company": "BRBCARD",
+    "role": "IT Analyst · Senior Software Engineer",
+    "period": "Oct 2021 – Sep 2022",
+    "description": "I developed and maintained features for the BRBCARD, Nação BRB FLA and DUX apps on Android and iOS. I integrated REST APIs with Flutter, Ionic and Angular applications."
+  },
+  {
+    "company": "Ministério da Cidadania · GM/MC",
+    "role": "Internal Management Coordinator · Web Developer",
+    "period": "Feb 2021 – Oct 2021",
+    "description": "I coordinated development for the public portal and intranet, monitored digital campaigns and managed performance reports. I also oversaw communications contracts."
+  },
+  {
+    "company": "Works Construção & Serviços",
+    "role": "Web Developer · Brazilian Ministry of Citizenship",
+    "period": "Oct 2017 – Oct 2021",
+    "description": "I built pages, forms and online calendars for the Ministry of Citizenship using WordPress, Plone, JavaScript and PHP. I integrated REST APIs and organized content publishing."
+  }
+]

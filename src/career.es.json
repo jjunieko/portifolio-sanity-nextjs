@@ -1,0 +1,48 @@
+[
+  {
+    "company": "Catálise",
+    "role": "Ingeniero de software sénior",
+    "period": "Jun 2025 – actualidad",
+    "description": "Creo agentes y chatbots que conectan modelos de lenguaje con API y reglas de negocio. Desarrollo pruebas de concepto con Python, Ollama, Groq, n8n y Blip.",
+    "detail": "Desarrollo servicios de gestión de títulos y operaciones de fondos FID/FIDC con Java 17, Spring Boot y PHP. Optimizo consultas y uso registros estructurados para rastrear operaciones en producción en AWS."
+  },
+  {
+    "company": "200DEV",
+    "role": "Ingeniero de software sénior",
+    "period": "Mar 2024 – jul 2025",
+    "description": "Reduje en torno a un 30 % el tiempo de respuesta de API críticas. Participé en decisiones de arquitectura para desacoplar microservicios de Open Finance, Pix, DDA y pagos bancarios.",
+    "detail": "Implementé procesos asíncronos con Kafka y RabbitMQ. Conecté modelos de lenguaje a herramientas internas mediante MCP y desarrollé flujos de atención automatizada en Java."
+  },
+  {
+    "company": "GLOBAL HITSS",
+    "role": "Analista desarrollador III · Ingeniero de software sénior",
+    "period": "Sept 2022 – abr 2024",
+    "description": "Lideré decisiones técnicas para modernizar sistemas hospitalarios de Ebserh, incluido AGHU. Integré sistemas heredados mediante API REST y mensajería para reducir fallos de comunicación.",
+    "detail": "Coordiné entregas con los equipos de producto y negocio, desde el desarrollo web y móvil hasta la publicación en tiendas y la operación en Azure con Docker."
+  },
+  {
+    "company": "FINITUM LIMITED",
+    "role": "Ingeniero de software sénior · Consultoría independiente",
+    "period": "Ene 2021 – dic 2023",
+    "description": "En Smiles, integré IA, interfaces de React y servicios de AWS Lambda. En Toro Investimentos, desarrollé funciones móviles con datos de mercado en tiempo real.",
+    "detail": "En In.Pacto, reestructuré plataformas para Assefaz y Embratur con distintos niveles de acceso en AWS. Para Catálise Investimentos, automaticé el procesamiento de datos financieros con modelos de lenguaje."
+  },
+  {
+    "company": "BRBCARD",
+    "role": "Analista de TI · Ingeniero de software sénior",
+    "period": "Oct 2021 – sept 2022",
+    "description": "Desarrollé y mantuve funciones de las aplicaciones BRBCARD, Nação BRB FLA y DUX para Android e iOS. Integré API REST con aplicaciones en Flutter, Ionic y Angular."
+  },
+  {
+    "company": "Ministério da Cidadania · GM/MC",
+    "role": "Coordinador de Gestión Interna · Desarrollador web",
+    "period": "Feb 2021 – oct 2021",
+    "description": "Coordiné el desarrollo del portal y la intranet, supervisé campañas digitales y gestioné informes de rendimiento. También supervisé contratos de comunicación."
+  },
+  {
+    "company": "Works Construção & Serviços",
+    "role": "Desarrollador web · Ministerio de Ciudadanía de Brasil",
+    "period": "Oct 2017 – oct 2021",
+    "description": "Desarrollé páginas, formularios y agendas electrónicas para el Ministerio de Ciudadanía con WordPress, Plone, JavaScript y PHP. Integré API REST y organicé la publicación de contenidos."
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "language": "Idioma",
+  "menu": "Menú",
+  "sections": {
+    "inicio": "Inicio",
+    "experiencia": "Experiencia",
+    "especialidades": "Especialidades",
+    "projetos": "Proyectos"
+  },
+  "contact": "Hablemos",
+  "heading": "Ingeniería de software e IA",
+  "title": "Liderazgo técnico, ingeniería de software e IA",
+  "intro": "Soy ingeniero de software sénior con más de 8 años de experiencia. Lidero decisiones técnicas en sistemas distribuidos y desarrollo agentes de IA en Catálise.",
+  "download": "Descargar CV",
+  "work": "Áreas de trabajo",
+  "workstreams": [
+    [
+      "Agentes de IA",
+      "Python",
+      "LLM",
+      "n8n y Blip"
+    ],
+    [
+      "Fondos",
+      "API",
+      "Java y PHP",
+      "FID/FIDC"
+    ],
+    [
+      "Operaciones",
+      "AWS",
+      "Registros",
+      "Observabilidad"
+    ]
+  ],
+  "funds": "Desarrollo integraciones para la gestión de títulos y operaciones de fondos FID/FIDC. Trabajo con Java 17, Spring Boot, Laravel, Hyperf y Python.",
+  "ops": "Optimizo consultas y uso registros estructurados para supervisar operaciones financieras en producción. También trabajo con AWS y procesos de integración y entrega continuas.",
+  "education": "Formación y objetivos profesionales",
+  "study": "Mi objetivo es trabajar como Tech Lead o Staff Engineer en software e IA. Tras completar un MBA en Ingeniería de Software en Unyleya, inicié dos MBA en Educaminas, en Arquitectura de Software e Inteligencia Artificial. Tengo previsto terminar ambos en junio de 2027.",
+  "less": "Mostrar menos",
+  "more": "Ver todos los proyectos",
+  "areas": [
+    [
+      "Arquitectura de software",
+      "Microservicios, API críticas y procesamiento de eventos con Kafka y RabbitMQ.",
+      "En 200DEV, participé en decisiones para reducir el acoplamiento entre servicios financieros. Ahora profundizo en arquitectura de software en el MBA de Educaminas."
+    ],
+    [
+      "Inteligencia artificial",
+      "Aplicaciones con modelos de lenguaje, RAG, fine-tuning y entornos de ejecución para agentes de IA.",
+      "En Catálise, conecto agentes a API y reglas de negocio. Estudio cómo comparar respuestas con y sin recuperación de contexto y cómo usar un harness para controlar herramientas y evaluar agentes."
+    ],
+    [
+      "Ciberdefensa",
+      "Protección de aplicaciones, control de acceso y seguridad de sistemas de IA.",
+      "Me centro en limitar permisos, proteger datos sensibles y registrar acciones para investigar incidentes. En los agentes, esto incluye validar el acceso a cada herramienta."
+    ]
+  ],
+  "projects": {
+    "FitBank 450": "Desarrollé funciones de pago con Pix, extractos y verificación de supervivencia para aplicaciones bancarias.",
+    "BRBCARD": "Desarrollé y actualicé aplicaciones de tarjetas y publiqué nuevas versiones en las tiendas.",
+    "Ebserh · Gov.br": "Adapté las interfaces de las aplicaciones de Ebserh al sistema de diseño del Gobierno federal de Brasil.",
+    "Assefaz": "Migré el portal a Next.js con gestión de contenidos en Sanity.",
+    "Nação BRB FLA": "Participé en la creación y mejora de la aplicación en Flutter.",
+    "ASO Medicina": "Desarrollé el sitio de la clínica con contenidos gestionados en Sanity.",
+    "Working Tech": "Creé sitios web y paneles de datos y actualicé aplicaciones móviles."
+  }
+}

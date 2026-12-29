@@ -1,3 +1,5 @@
+import { useRouter } from 'next/router'
+import { FiGlobe, FiChevronDown } from 'react-icons/fi'
 import Head from 'next/head'
 import { useState } from 'react'
 import {
@@ -16,52 +18,18 @@ import { portfolio } from '../src/sanity'
 
 const linkedin = 'https://www.linkedin.com/in/joao-junior-it/'
 const github = 'https://github.com/jjunieko'
-const sections = {
-  inicio: 'Início',
-  experiencia: 'Experiência',
-  especialidades: 'Especialidades',
-  projetos: 'Projetos',
-}
-const areas = [
-  [
-    LuCodeXml,
-    'Arquitetura de software',
-    'Microsserviços, APIs críticas e processamento de eventos com Kafka e RabbitMQ.',
-    'Na 200DEV, participei de decisões para reduzir o acoplamento entre serviços financeiros. Hoje aprofundo meus estudos em arquitetura de software no MBA da Educaminas.',
-  ],
-  [
-    LuBrainCircuit,
-    'Inteligência artificial',
-    'Aplicações com LLMs, RAG, fine-tuning e harnesses para agentes de IA.',
-    'Na Catálise, conecto agentes a APIs e regras de negócio. Estudo como comparar respostas com e sem recuperação de contexto e como usar um harness para controlar ferramentas e avaliar os agentes.',
-  ],
-  [
-    LuShieldCheck,
-    'Defesa cibernética',
-    'Proteção de aplicações, controle de acesso e segurança de sistemas de IA.',
-    'O foco é limitar permissões, proteger dados sensíveis e registrar ações para investigar incidentes. Em agentes, isso inclui validar o acesso a cada ferramenta.',
-  ],
-]
+const icons = [LuCodeXml, LuBrainCircuit, LuShieldCheck]
 
-const workstreams = [
-  ['Agentes de IA', 'Python', 'LLMs', 'n8n e Blip'],
-  ['Fundos', 'APIs', 'Java e PHP', 'FID/FIDC'],
-  ['Operação', 'AWS', 'Logs', 'Observabilidade'],
-]
-
-function CurrentWork({ job }) {
+function CurrentWork({ job, t }) {
   const [active, setActive] = useState(0)
-  const descriptions = [
-    job.description,
-    'Desenvolvo integrações para a gestão de títulos e operações de fundos FID/FIDC. Trabalho com Java 17, Spring Boot, Laravel, Hyperf e Python.',
-    'Otimizo consultas e uso logs estruturados para acompanhar operações financeiras em produção. Também trabalho com AWS e pipelines de integração e entrega contínuas.',
-  ]
+  const { workstreams } = t
+  const descriptions = [job.description, t.funds, t.ops]
   return (
     <article className="current">
       <small>{job.period}</small>
       <h3>{job.company}</h3>
       <strong>{job.role}</strong>
-      <div className="switches" aria-label="Frentes de atuação" role="group">
+      <div className="switches" aria-label={t.work} role="group">
         {workstreams.map(([label], i) => (
           <button
             key={label}
@@ -84,7 +52,16 @@ function CurrentWork({ job }) {
   )
 }
 
-function Navigation() {
+function Navigation({ t }) {
+  const { sections } = t
+  const router = useRouter()
+  function changeLanguage(event) {
+    setOpen(false)
+    router.replace(router.asPath, undefined, {
+      locale: event.target.value,
+      scroll: false,
+    })
+  }
   const [open, setOpen] = useState(false)
   return (
     <header
@@ -95,7 +72,7 @@ function Navigation() {
       <div className="wrap bar">
         <a
           href="#inicio"
-          aria-label="João Júnior, início"
+          aria-label={`João Júnior, ${sections.inicio}`}
           className="brand"
           onClick={() => setOpen(false)}
         >
@@ -108,16 +85,38 @@ function Navigation() {
             </a>
           ))}
         </nav>
+        <label className="language">
+          <FiGlobe aria-hidden="true" />
+          <span aria-hidden="true">
+            {router.locale.split('-')[0].toUpperCase()}
+          </span>
+          <FiChevronDown aria-hidden="true" />
+          <select
+            aria-label={t.language}
+            value={router.locale}
+            onChange={changeLanguage}
+          >
+            <option value="pt-BR" lang="pt-BR">
+              Português
+            </option>
+            <option value="en" lang="en">
+              English
+            </option>
+            <option value="es" lang="es">
+              Español
+            </option>
+          </select>
+        </label>
         <a
           className="btn contact"
           href="#contato"
           onClick={() => setOpen(false)}
         >
-          Vamos conversar <FiArrowUpRight />
+          {t.contact} <FiArrowUpRight />
         </a>
         <button
           className="menu"
-          aria-label="Menu"
+          aria-label={t.menu}
           aria-controls="menu"
           aria-expanded={open}
           onClick={() => setOpen(!open)}
@@ -138,41 +137,32 @@ function Heading({ number, children }) {
   )
 }
 
-export default function Home({ name, experience, projects }) {
+export default function Home({ name, experience, projects, t, cv }) {
   const [all, setAll] = useState(false)
   return (
     <div id="inicio">
       <Head>
-        <title>
-          {name + ' | Liderança técnica, engenharia de software e IA'}
-        </title>
-        <meta
-          name="description"
-          content="Engenheiro de software sênior com mais de oito anos de experiência. Arquitetura distribuída, liderança técnica e IA aplicada a sistemas financeiros."
-        />
+        <title>{name + ' | ' + t.title}</title>
+        <meta name="description" content={t.intro} />
         <link rel="icon" href="/jj.svg" />
       </Head>
-      <Navigation />
+      <Navigation t={t} />
       <main>
         <div className="hero">
           <div className="wrap intro">
             <div className="copy">
-              <div className="eyebrow">Engenharia de software e IA</div>
+              <div className="eyebrow">{t.heading}</div>
               <h1>
                 {name}
                 <span>.</span>
               </h1>
-              <p>
-                Engenheiro de software sênior com mais de 8 anos de experiência.
-                Lidero decisões técnicas em sistemas distribuídos e desenvolvo
-                agentes de IA na Catálise.
-              </p>
+              <p>{t.intro}</p>
               <div className="actions">
                 <a className="btn primary" href="#experiencia">
-                  Experiência <FiArrowDown />
+                  {t.sections.experiencia} <FiArrowDown />
                 </a>
-                <a className="btn" href="/joao-junior-cv.pdf" download>
-                  Baixar CV <FiDownload />
+                <a className="btn" href={cv} download>
+                  {t.download} <FiDownload />
                 </a>
                 <a className="social" href={linkedin} aria-label="LinkedIn">
                   <FiLinkedin />
@@ -186,8 +176,8 @@ export default function Home({ name, experience, projects }) {
           </div>
         </div>
         <section className="wrap" id="experiencia">
-          <Heading number="01">Experiência</Heading>
-          <CurrentWork job={experience[0]} />
+          <Heading number="01">{t.sections.experiencia}</Heading>
+          <CurrentWork t={t} job={experience[0]} />
           {experience
             .slice(1)
             .map(({ company, role, period, description, detail }) => (
@@ -203,32 +193,30 @@ export default function Home({ name, experience, projects }) {
             ))}
         </section>
         <section className="wrap" id="especialidades">
-          <Heading number="02">Especialidades</Heading>
+          <Heading number="02">{t.sections.especialidades}</Heading>
           <div className="cards">
-            {areas.map(([Icon, title, text, more]) => (
-              <details key={title}>
-                <summary>
-                  <Icon className="icon" />
-                  <FiPlus className="plus" />
-                  <h3>{title}</h3>
-                  <p>{text}</p>
-                </summary>
-                <p>{more}</p>
-              </details>
-            ))}
+            {t.areas.map(([title, text, more], i) => {
+              const Icon = icons[i]
+              return (
+                <details key={i}>
+                  <summary>
+                    <Icon className="icon" />
+                    <FiPlus className="plus" />
+                    <h3>{title}</h3>
+                    <p>{text}</p>
+                  </summary>
+                  <p>{more}</p>
+                </details>
+              )
+            })}
           </div>
           <div className="study">
-            <h3>Formação e próximos passos</h3>
-            <p>
-              Minha meta é atuar como Tech Lead ou Staff Engineer em software e
-              IA. Após o MBA em Engenharia de Software pela Unyleya, iniciei
-              dois MBAs na Educaminas, em Arquitetura de Software e Inteligência
-              Artificial, com conclusão prevista para junho de 2027.
-            </p>
+            <h3>{t.education}</h3>
+            <p>{t.study}</p>
           </div>
         </section>
         <section className="wrap" id="projetos">
-          <Heading number="03">Projetos</Heading>
+          <Heading number="03">{t.sections.projetos}</Heading>
           <div className="cards">
             {projects
               .slice(0, all ? projects.length : 3)
@@ -255,11 +243,11 @@ export default function Home({ name, experience, projects }) {
             >
               {all ? (
                 <>
-                  Mostrar menos <FiMinus />
+                  {t.less} <FiMinus />
                 </>
               ) : (
                 <>
-                  Ver todos os projetos ({projects.length}) <FiPlus />
+                  {t.more} ({projects.length}) <FiPlus />
                 </>
               )}
             </button>
@@ -269,7 +257,8 @@ export default function Home({ name, experience, projects }) {
       <footer id="contato">
         <div className="wrap">
           <h2>
-            Vamos conversar<span>?</span>
+            {t.contact}
+            <span>.</span>
           </h2>
           <div className="actions">
             <a className="btn primary" href={linkedin}>
@@ -285,6 +274,6 @@ export default function Home({ name, experience, projects }) {
   )
 }
 
-export async function getStaticProps() {
-  return { props: await portfolio(), revalidate: 3600 }
+export async function getStaticProps({ locale }) {
+  return { props: await portfolio(locale), revalidate: 3600 }
 }

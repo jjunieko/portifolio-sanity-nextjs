@@ -13,6 +13,11 @@ const policy = [
 ].join('; ')
 
 module.exports = {
+  i18n: {
+    locales: ['pt-BR', 'en', 'es'],
+    defaultLocale: 'pt-BR',
+    localeDetection: false,
+  },
   reactStrictMode: true,
   devIndicators: false,
   poweredByHeader: false,

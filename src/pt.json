@@ -1,0 +1,59 @@
+{
+  "language": "Idioma",
+  "menu": "Menu",
+  "sections": {
+    "inicio": "Início",
+    "experiencia": "Experiência",
+    "especialidades": "Especialidades",
+    "projetos": "Projetos"
+  },
+  "contact": "Vamos conversar",
+  "heading": "Engenharia de software e IA",
+  "title": "Liderança técnica, engenharia de software e IA",
+  "intro": "Engenheiro de software sênior com mais de 8 anos de experiência. Lidero decisões técnicas em sistemas distribuídos e desenvolvo agentes de IA na Catálise.",
+  "download": "Baixar CV",
+  "work": "Frentes de atuação",
+  "workstreams": [
+    [
+      "Agentes de IA",
+      "Python",
+      "LLMs",
+      "n8n e Blip"
+    ],
+    [
+      "Fundos",
+      "APIs",
+      "Java e PHP",
+      "FID/FIDC"
+    ],
+    [
+      "Operação",
+      "AWS",
+      "Logs",
+      "Observabilidade"
+    ]
+  ],
+  "funds": "Desenvolvo integrações para a gestão de títulos e operações de fundos FID/FIDC. Trabalho com Java 17, Spring Boot, Laravel, Hyperf e Python.",
+  "ops": "Otimizo consultas e uso logs estruturados para acompanhar operações financeiras em produção. Também trabalho com AWS e pipelines de integração e entrega contínuas.",
+  "education": "Formação e próximos passos",
+  "study": "Minha meta é atuar como Tech Lead ou Staff Engineer em software e IA. Após o MBA em Engenharia de Software pela Unyleya, iniciei dois MBAs na Educaminas, em Arquitetura de Software e Inteligência Artificial, com conclusão prevista para junho de 2027.",
+  "less": "Mostrar menos",
+  "more": "Ver todos os projetos",
+  "areas": [
+    [
+      "Arquitetura de software",
+      "Microsserviços, APIs críticas e processamento de eventos com Kafka e RabbitMQ.",
+      "Na 200DEV, participei de decisões para reduzir o acoplamento entre serviços financeiros. Hoje aprofundo meus estudos em arquitetura de software no MBA da Educaminas."
+    ],
+    [
+      "Inteligência artificial",
+      "Aplicações com LLMs, RAG, fine-tuning e harnesses para agentes de IA.",
+      "Na Catálise, conecto agentes a APIs e regras de negócio. Estudo como comparar respostas com e sem recuperação de contexto e como usar um harness para controlar ferramentas e avaliar os agentes."
+    ],
+    [
+      "Defesa cibernética",
+      "Proteção de aplicações, controle de acesso e segurança de sistemas de IA.",
+      "O foco é limitar permissões, proteger dados sensíveis e registrar ações para investigar incidentes. Em agentes, isso inclui validar o acesso a cada ferramenta."
+    ]
+  ]
+}
