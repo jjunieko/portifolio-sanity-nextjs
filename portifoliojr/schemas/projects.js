@@ -13,6 +13,7 @@ export default {
             title: 'Projects',
             type: 'object',
             fields: [
+              {name: 'publicPortfolio', title: 'Exibir no portfólio público', type: 'boolean', initialValue: false},
               {
                 name: 'image',
                 title: 'Image',

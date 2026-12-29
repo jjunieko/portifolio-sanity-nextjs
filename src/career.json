@@ -1,0 +1,48 @@
+[
+  {
+    "company": "Catálise",
+    "role": "Engenheiro de software sênior",
+    "period": "Jun 2025 – atual",
+    "description": "Crio agentes e chatbots que conectam modelos de linguagem a APIs e regras de negócio. Desenvolvo provas de conceito com Python, Ollama, Groq, n8n e Blip.",
+    "detail": "Evoluo serviços de gestão de títulos e operações de fundos FID/FIDC com Java 17, Spring Boot e PHP. Otimizo consultas e uso logs estruturados para rastrear operações em produção na AWS."
+  },
+  {
+    "company": "200DEV",
+    "role": "Engenheiro de software sênior",
+    "period": "Mar 2024 – jul 2025",
+    "description": "Reduzi em cerca de 30% o tempo de resposta de APIs críticas. Participei de decisões de arquitetura para desacoplar microsserviços de Open Finance, Pix, DDA e boletos.",
+    "detail": "Implementei processamento assíncrono com Kafka e RabbitMQ. Integrei LLMs a ferramentas internas via MCP e desenvolvi fluxos de atendimento automatizado em Java."
+  },
+  {
+    "company": "GLOBAL HITSS",
+    "role": "Analista Desenvolvedor III · Engenheiro de software sênior",
+    "period": "Set 2022 – abr 2024",
+    "description": "Conduzi decisões técnicas para modernizar sistemas hospitalares da Ebserh, incluindo o AGHU. Integrei sistemas legados com APIs REST e mensageria para reduzir falhas de comunicação.",
+    "detail": "Alinhei entregas com produto e negócio, do desenvolvimento web e mobile à publicação em lojas e à operação em Azure com Docker."
+  },
+  {
+    "company": "FINITUM LIMITED",
+    "role": "Engenheiro de software sênior · Consultoria PJ",
+    "period": "Jan 2021 – dez 2023",
+    "description": "Na Smiles, integrei IA, interfaces React e serviços em AWS Lambda. Na Toro Investimentos, desenvolvi funcionalidades móveis com dados de mercado em tempo real.",
+    "detail": "Na In.Pacto, reestruturei plataformas para Assefaz e Embratur com diferentes níveis de acesso na AWS. Para a Catálise Investimentos, automatizei o processamento de dados financeiros com LLMs."
+  },
+  {
+    "company": "BRBCARD",
+    "role": "Analista de TI · Engenheiro de software sênior",
+    "period": "Out 2021 – set 2022",
+    "description": "Desenvolvi e mantive funcionalidades dos aplicativos BRBCARD, Nação BRB FLA e DUX para Android e iOS. Integrei APIs REST com aplicações em Flutter, Ionic e Angular."
+  },
+  {
+    "company": "Ministério da Cidadania · GM/MC",
+    "role": "Coordenador de Gestão Interna · Desenvolvedor web",
+    "period": "Fev 2021 – out 2021",
+    "description": "Coordenei o desenvolvimento de páginas do portal e da intranet, acompanhei campanhas digitais e gerenciei relatórios de desempenho. Atuei na fiscalização de contratos de comunicação."
+  },
+  {
+    "company": "Works Construção & Serviços",
+    "role": "Desenvolvedor web · Ministério da Cidadania",
+    "period": "Out 2017 – out 2021",
+    "description": "Desenvolvi páginas, formulários e agendas eletrônicas para o Ministério da Cidadania com WordPress, Plone, JavaScript e PHP. Integrei APIs REST e organizei a publicação de conteúdo."
+  }
+]

@@ -1,38 +1,23 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Portfólio de João Júnior
 
-## Getting Started
+Use Node 24.15 ou superior da série 24 e npm. Há dois projetos com lockfiles independentes.
 
-First, run the development server:
+## Site
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+Na raiz, execute `npm ci` e `npm run dev`. Abra http://localhost:3000.
+Para validar, rode `npm run lint` e `npm run build`. O comando `npm start` serve a compilação.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- O arquivo `pages/index.js` contém as especialidades e os links de contato.
+- A experiência em `src/career.json` segue a ordem do currículo, com as consultorias simultâneas. O primeiro vínculo alimenta o destaque. Ao mudar a empresa atual, atualize também as frentes de atuação em `pages/index.js`.
+- Para gerar o CV público no Windows, use `python cv.py` com ReportLab e as fontes Arial instaladas. Revise o PDF antes de publicar. Mantenha o perfil original fora do projeto.
+- O site usa os projetos de `src/profile.js` por padrão. Para habilitar o CMS, defina SANITY_PROJECT_ID e SANITY_DATASET em `.env.local`. A lista do CMS substitui a local quando houver projetos com URL HTTPS marcados para exibição pública. A página é revalidada a cada hora sob demanda.
+- Para regenerar a ilustração, execute `node src/generate-knot.cjs`.
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## Sanity Studio
 
-[API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+Em `portifoliojr`, execute `npm ci`, depois `npm run dev` ou `npm run build`.
+O Studio usa o dataset production. Publicar alterações no Studio altera esse dataset.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
+O site só lê dados públicos. Não inclua tokens em variáveis NEXT_PUBLIC nem em arquivos versionados. O contato é feito pelo LinkedIn.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+A opção de exibição controla apenas a página. Não coloque contatos privados nem mensagens em datasets públicos. Revogue a credencial antiga no painel do Sanity e revise os dados já publicados.

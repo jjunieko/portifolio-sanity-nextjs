@@ -49,6 +49,7 @@ export default {
                 title: 'Period',
                 type: 'string',
               },
+              {name: 'description', title: 'Principais entregas', type: 'text'},
             ],
           },
         ],

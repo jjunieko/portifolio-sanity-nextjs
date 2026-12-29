@@ -1,18 +1,13 @@
 import {defineConfig} from 'sanity'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemas'
 
 export default defineConfig({
   name: 'default',
-  title: 'portifolioJr',
-
+  title: 'Portfólio | João Júnior',
   projectId: '22wco24f',
   dataset: 'production',
-
-  plugins: [deskTool(), visionTool()],
-
-  schema: {
-    types: schemaTypes,
-  },
+  plugins: [structureTool(), visionTool()],
+  schema: {types: schemaTypes},
 })

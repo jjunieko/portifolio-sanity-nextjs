@@ -1,4 +1,5 @@
-import '../styles/globals.scss'
+import '@fontsource-variable/manrope/index.css'
+import '../styles/globals.css'
 
 export default function App({ Component, pageProps }) {
   return <Component {...pageProps} />
