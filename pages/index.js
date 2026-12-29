@@ -1,5 +1,4 @@
 import { useRouter } from 'next/router'
-import { FiGlobe, FiChevronDown } from 'react-icons/fi'
 import Head from 'next/head'
 import { useState } from 'react'
 import {
@@ -52,13 +51,18 @@ function CurrentWork({ job, t }) {
   )
 }
 
+function rememberLanguage(locale) {
+  document.cookie = `NEXT_LOCALE=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`
+}
+
 function Navigation({ t }) {
   const { sections } = t
   const router = useRouter()
-  function changeLanguage(event) {
+  function changeLanguage(locale) {
+    rememberLanguage(locale)
     setOpen(false)
     router.replace(router.asPath, undefined, {
-      locale: event.target.value,
+      locale,
       scroll: false,
     })
   }
@@ -85,28 +89,25 @@ function Navigation({ t }) {
             </a>
           ))}
         </nav>
-        <label className="language">
-          <FiGlobe aria-hidden="true" />
-          <span aria-hidden="true">
-            {router.locale.split('-')[0].toUpperCase()}
-          </span>
-          <FiChevronDown aria-hidden="true" />
-          <select
-            aria-label={t.language}
-            value={router.locale}
-            onChange={changeLanguage}
-          >
-            <option value="pt-BR" lang="pt-BR">
-              Português
-            </option>
-            <option value="en" lang="en">
-              English
-            </option>
-            <option value="es" lang="es">
-              Español
-            </option>
-          </select>
-        </label>
+        <div className="language" role="group" aria-label={t.language}>
+          {Object.entries({
+            'pt-BR': 'Português',
+            en: 'English',
+            es: 'Español',
+          }).map(([locale, label]) => (
+            <button
+              key={locale}
+              type="button"
+              lang={locale}
+              aria-label={label}
+              title={label}
+              aria-pressed={router.locale === locale}
+              onClick={() => changeLanguage(locale)}
+            >
+              {locale.slice(0, 2).toUpperCase()}
+            </button>
+          ))}
+        </div>
         <a
           className="btn contact"
           href="#contato"

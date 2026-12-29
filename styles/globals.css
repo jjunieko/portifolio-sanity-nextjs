@@ -10,6 +10,7 @@
   color: #f5f8ff;
   font-family: 'Manrope Variable', sans-serif;
   scroll-behavior: smooth;
+  scroll-padding-top: 83px;
 }
 body,
 h1,
@@ -39,7 +40,9 @@ button {
 }
 header {
   border-bottom: 1px solid var(--line);
-  position: relative;
+  position: sticky;
+  top: 0;
+  background: #080c12;
   z-index: 3;
 }
 .bar,
@@ -570,35 +573,28 @@ footer h2 {
   }
 }
 .language {
-  position: relative;
   display: flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 42px;
-  padding: 0 8px;
-  font-weight: 700;
-  font-size: 14px;
-  border-radius: 8px;
+  padding: 3px;
+  background: #101c26;
+  border: 1px solid #365965;
+  border-radius: 10px;
 }
-.language span {
-  color: inherit;
+.language button {
+  min-width: 39px;
+  height: 34px;
+  border-radius: 6px;
+  color: #d6e2ef;
+  font-weight: 800;
+  font-size: 13px;
 }
-.language svg:first-child,
-.language:hover {
+.language button:hover {
   color: var(--cyan);
 }
-.language select {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
+.language button[aria-pressed='true'] {
+  background: var(--cyan);
+  color: #061019;
 }
-.language:focus-within {
-  outline: 2px solid var(--cyan);
-}
-@media (max-width: 1000px) {
+@media (max-width: 1080px) {
   nav {
     gap: 14px;
     font-size: 13px;
@@ -607,28 +603,26 @@ footer h2 {
     padding: 0 8px;
     gap: 6px;
   }
-}
-@media (max-width: 760px) {
-  .language {
-    margin-left: auto;
-    margin-right: 8px;
+  .bar {
+    width: 94%;
   }
+}
+@media (max-width: 850px) {
   .contact {
-    margin-left: 0;
-  }
-  .language {
-    gap: 4px;
-  }
-}
-@media (max-width: 400px) {
-  .contact svg,
-  .language svg:first-child {
     display: none;
   }
-  .menu {
-    padding-left: 8px;
+}
+@media (max-width: 760px) {
+  .bar {
+    width: 90%;
   }
   .language {
-    margin-right: 2px;
+    margin-left: auto;
+  }
+}
+@media (min-width: 430px) and (max-width: 760px) {
+  .contact {
+    display: flex;
+    margin-left: 12px;
   }
 }
