@@ -1,6 +1,6 @@
 # Portfólio de João Júnior
 
-Use Node 24.15 ou superior da série 24 e npm. Há dois projetos com lockfiles independentes.
+Use Node.js 26.x e npm para o site, como na Vercel. O Sanity Studio possui um lockfile independente.
 
 ## Site
 
